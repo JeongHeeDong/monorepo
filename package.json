@@ -1,0 +1,7 @@
+{
+  "name": "linkaireport-subdir-check",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ]
+}
